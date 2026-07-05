@@ -40,9 +40,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0005_000.yaml, hash: 'sha256:9e9a7d519bfef3cbb27d0ed5c678ea7f74c3afc4ee3ab7593802d6352794bfc2'}
-  - {seq: 1, filename: KR6k0005_001.yaml, hash: 'sha256:4d938a7e82accb07c62583f96a04e0c00eb4e325a300b1132095a0cfb984d0db'}
+  - {seq: 1, filename: KR6k0005_001.yaml, hash: 'sha256:2c1be7819236400ed5fea308b9ed1e62768d5fc4edcd8c56415ab1019334a4ef'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0005_001.markers.yaml, hash: 'sha256:7672341127b69e7a87216c477a8d148e7bbd5549fe72417a683a8f3eaa352689'}
+  - {seq: 0, role: markers, filename: assets/KR6k0005_000.markers.yaml, hash: 'sha256:e470c20a691a8fa0948ad740cdb5d6718eaee7b31c1843caa7edd44e22c84ccc'}
+  - {seq: 1, role: markers, filename: assets/KR6k0005_001.markers.yaml, hash: 'sha256:a061eeb775636dfb0f51e599b96d0fbd2f76a30b42b6fa783c08eae5b003ac72'}
 table_of_contents:
 - ref:
     seq: 1
@@ -54,7 +55,4 @@ table_of_contents:
   label: 彌沙塞羯磨本
   type: juan
   level: 1
-hash: sha256:679d830ac5c89eb25f21c361625bc5341c34d2dbd716881fd8927859b9f2f68e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:9fcf3960f193a266f0d8eda3ccabfe49ba24fb6da26c6a629ff4dcaf7279ca09
